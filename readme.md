@@ -4,7 +4,7 @@ Prototipo de interfaz web accesible diseñado para personas con baja visión, en
 
 ## Funcionalidades principales
 
-1. **Reconocimiento de productos:** Vista previa de cámara y botón **Play** con icono de altavoz para iniciar o detener la lectura descriptiva por voz.
+1. **Lectura de texto en imágenes:** Vista previa de cámara y botón **Play** con icono de altavoz para iniciar o detener la lectura por voz.
 2. **Personas, paisajes y colores:** Vista previa de cámara con indicadores de color (verde, morado y naranja) y botón **Play** con altavoz para reproducir descripciones del entorno.
 3. **Documentos importantes:** Cuadrícula paginada de documentos (3 elementos por página, de 9 disponibles), vista de detalle y reproducción/lectura en voz alta mediante síntesis de voz del navegador (`speechSynthesis`).
 
